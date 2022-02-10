@@ -9,3 +9,5 @@ Here to record how I fixed problems between google sign in and account(for this 
 
 2. Signup first and use the Google to sign in(same email address
 - connect this existed account with google account, the user info still uses the original one instead Google user info. So user can use password or google to login.
+
+PS: formik is a super nice package! I love it so much!!
